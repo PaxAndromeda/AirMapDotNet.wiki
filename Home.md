@@ -1,6 +1,4 @@
-# Namespaces
- 
-
+This is the home page for the AirMapDotNet documentation.
 
 ## Namespaces
 &nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="N_AirMapDotNet">AirMapDotNet</a></td><td>
